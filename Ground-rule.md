@@ -4,6 +4,6 @@
 - 서로 존중하고 배려합니다.
 - 기분이 상하면 바로 그 자리에서 얘기합니다.
 - 의견 차이가 있을 때는 다음과 같은 방법으로 조율합니다.
-    - 1. 설득
-    - 2. [Link](https://m.search.naver.com/search.naver?sm=mtp_sly.hst&where=m&query=%EB%8F%8C%EB%A6%BC%ED%8C%90&acr=0)
+    1. 설득
+    2. [Link](https://m.search.naver.com/search.naver?sm=mtp_sly.hst&where=m&query=%EB%8F%8C%EB%A6%BC%ED%8C%90&acr=0)
 - 문서화를 게을리하지 않습니다.
