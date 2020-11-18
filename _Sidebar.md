@@ -3,7 +3,9 @@
   * [Ground rule](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Ground-rule)
 
 ## 🗂 Document
-  * DB Schema
+  * [기획서](https://docs.google.com/presentation/d/1fi3qxlIQIMb2RBOowvshsdAujtwnlJcHvdZBSS9jVLM/edit#slide=id.gab5e203b08_2_51)
+  * [Backlog](https://docs.google.com/spreadsheets/d/1ETdbHj9wcMq7f9w6AYJnS_aCk9H8cTeX2V2qf03RcGM/edit#gid=0)
+  * [DB Schema](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/DB-Schema)
 
 ## 🗓 Log
 <details>
