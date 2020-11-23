@@ -23,7 +23,7 @@
 
 ## DAY4
 
-- Jenkins 세팅
+- 자동 배포 (BE: Jenkins, Docker, FE: Nginx)
 - 컴포넌트 레이아웃 설계
 - 기반설정 이슈 생성
 
