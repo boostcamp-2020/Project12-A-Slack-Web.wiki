@@ -23,7 +23,7 @@
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- Error handling 예시 추가<br> - swagger 예시 추가<br>|
+|한 일|- Error handling 예시 추가<br> - swagger 예시 추가<br>- 협의한 컨벤션 Wiki에 정리|
 |할 일|- 개발 시작<br>|
 
 ### 박준호
