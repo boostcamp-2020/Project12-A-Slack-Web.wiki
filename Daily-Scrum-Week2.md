@@ -39,34 +39,32 @@
 |할 일|- 로그인 페이지(아토믹 디자인)<br>- 로그인 분기처리 |
 |하고 싶은 말| 스타일 컨벤션도 정해야 합니다!|
 
+
 ## DAY3
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Text atom 구현<br> - Button, ButtonDiv 수정<br>- BE alias 설정|
+|할 일|- ActionBar Organism 생성 <br> - modal 컴포넌트 구현 <br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Image atom 구현<br> - message create API<br>- swagger auth 설정|
+|할 일|- storybook 설정<br> - Thread organism<br>|
+|하고 싶은 말|[논의 사항 같이 보기](https://github.com/boostcamp-2020/Project12-A-Slack-Web/pull/68)|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Icon atom 다시 만듬<br>|
+|할 일|- HeaderInput molecule 만들기<br>HeaderProfile molecule 만들기<br>|
 
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- 아토믹 디자인 중 atom, molecule ts로 디자인<br>- Button, ButtonDiv 구현|
+|할 일|- 로그인 분기 처리 및 axios respone type 관리 <br> - 로그인 페이지, workspace page 구현|
 
 ## DAY4
 ### 김서영
