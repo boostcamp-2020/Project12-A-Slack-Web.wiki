@@ -70,30 +70,28 @@
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Modal Component<br> - Fix router 서버렌더링 <br>|
+|할 일|- Action Bar Component<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- MessageCard UI<br> - ReplyButton UI<br>|
+|할 일|- MessageCard + ReplyButton 연결<br> - MessageCard Hover<br>|
+|하고 싶은 말|- Style 정리합시다<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Header Component<br>|
+|할 일|- Header Component에 modal event 적용<br>- Sidebar Component<br>|
 
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- nginx 포팅 <br> - workspace cr api 및 join api 작성 <br> - 로그인 분기처리 <br>|
+|할 일|- workspace 초대링크 생성하기 <br> - workspace join page <br> - circular denpendcy 해결 <br>|
+
 
 ## DAY5
 ### 김서영
