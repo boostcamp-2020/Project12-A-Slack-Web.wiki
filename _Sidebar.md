@@ -33,10 +33,8 @@
 <details>
   <summary>Weekly Peer session</summary>
   <ul>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week1'>Week 1</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week2'>Week 2</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week3'>Week 3</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week4'>Week 4</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%9A%8C%EA%B3%A0-Week5'>Week 5</a></li>
+    <li><a href=''>Week 2</a></li>
+    <li><a href=''>Week 2</a></li>
+    <li><a href=''>Week 2</a></li>
   </ul>
 </details>
