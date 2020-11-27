@@ -92,32 +92,27 @@
 |한 일|- nginx 포팅 <br> - workspace cr api 및 join api 작성 <br> - 로그인 분기처리 <br>|
 |할 일|- workspace 초대링크 생성하기 <br> - workspace join page <br> - circular denpendcy 해결 <br>|
 
-
 ## DAY5
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- ActionMenuButton, ReactionPicker, MessageActionMenu, ActionBar 컴포넌트 구현 |
+|할 일|- 채널 Header 구현<br> - Thread Detail 컴포넌트(레이아웃) 구현<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- MessageEditor 컴포넌트 구현<br>|
+|할 일|- Thread 생성 전과정<br> - Swagger 정리<br>- Storybook 기능 추가<br> |
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Header popup 구현<br>|
+|할 일|- Sidebar 구현<br>- Socket.io 정리<br>|
 
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- create read api 작성 <br>|
+|할 일|- redux와 socket 사용을 이용한 layer설계 <br>|
