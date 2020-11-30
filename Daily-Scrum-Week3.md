@@ -6,33 +6,7 @@
 - **[DAY5](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week3#day5)**
 
 ## DAY1
-### 김서영
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 김혜지
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 박준호
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 이한주
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+- 3주차 TASK 분배
 
 ## DAY2
 ### 김서영
