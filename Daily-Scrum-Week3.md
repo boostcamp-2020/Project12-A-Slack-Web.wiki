@@ -19,9 +19,8 @@
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- thread/message UI API 구현<br> - Redux 공부<br>|
+|할 일|- Redux/Socket.io 공부|
 
 ### 박준호
 |Question|Answer|
