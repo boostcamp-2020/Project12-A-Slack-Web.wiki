@@ -32,9 +32,8 @@
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Redux/Socket.io 공부 <br>|
+|할 일|- Redux/Socket.io 공부 및 구현<br> - workspace reducer 구현<br>|
 
 ## DAY3
 ### 김서영
