@@ -13,7 +13,7 @@
 |Question|Answer|
 |:------:|------|
 |한 일|- ChannelCard 구현 <br> - ChannelBrowser page 구현<br> - Channel main view 구현(실패)<br>|
-|할 일|- Channel main view 구현(스크롤 아래 고정) <br>|
+|할 일|- Channel main view 구현(스크롤 아래 고정) <br>- Redux/Socket.io 공부<br>|
 |하고 싶은 말|- 피곤하다<br>|
 
 ### 김혜지
