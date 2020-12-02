@@ -40,29 +40,27 @@
 |Question|Answer|
 |:------:|------|
 |한 일|- Channel(thread list) main view 구현 <br> - Thread Detail 구현(sub view open) <br>|
-|할 일|- emoji render, db 저장 방식 공부 및 구현 <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|할 일|- emoji render, db 저장 방식 공부 및 구현 <br> - socket.io & redux 공부<br>|
+|하고 싶은 말|- 언니 너무 피곤하다..<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Redux 기본 뼈대 잡기<br> - socket.io 공부<br>|
+|할 일|- socket.io 공부/적용<br> - store 더 만들어서 적용시키기<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- 모달<br> 공부<br>|
+|할 일|- 리덕스 + 소켓 공부<br>|
 
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Redux 기본 뼈대 잡기<br>|
+|할 일|- Auth 분기 처리<br> - <br>|
+|하고 싶은 말|- 어제 npm이라는 신세계를 탐험했다.<br>|
 
 ## DAY4
 ### 김서영
