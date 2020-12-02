@@ -39,7 +39,7 @@
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
+|한 일|- Channel(thread list) main view 구현 <br> - Thread Detail 구현(sub view open) <br>|
 |할 일|- <br> - <br>|
 |하고 싶은 말|- <br> - <br>|
 
