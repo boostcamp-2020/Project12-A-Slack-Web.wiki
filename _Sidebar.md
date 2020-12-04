@@ -36,7 +36,7 @@
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week2-1'>Week 2-1</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week2-2'>Week 2-2</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week3-1'>Week 3-1</a></li>
-    <li><a href=''>Week 3-2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week3-2'>Week 3-2</a></li>
     <li><a href=''>Week 3-3</a></li>
     <li><a href=''>Week 4</a></li>
   </ul>
