@@ -3,7 +3,6 @@
 - **[DAY2](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week3#day2)**
 - **[DAY3](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week3#day3)**
 - **[DAY4](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week3#day4)**
-- **[DAY5](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week3#day5)**
 
 ## DAY1
 - 3주차 TASK 분배
@@ -86,32 +85,3 @@
 |:------:|------|
 |한 일|- Auth 연결 <br> - socket.io 적용<br>|
 |할 일|- redux/socket 코드 리펙토링<br> - redux와 모델 연결 <br>|
-
-## DAY5
-### 김서영
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 김혜지
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 박준호
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 이한주
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
