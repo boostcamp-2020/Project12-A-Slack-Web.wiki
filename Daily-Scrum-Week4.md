@@ -33,23 +33,20 @@
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Channel browser에서 join<br> - Add Member modal 구현(SelectedTeammate, SelectableTeammate 구현)<br>|
+|할 일|- member list modal에서 멤버 조회(검색)<br> -  member remove / channel leave<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Thread Update/Delete 기능 구현 완료<br> - Thread의 모든 message 가져오기 <br>|
+|할 일|- Message socket 연결 설계<br> - Message CUD 구현<br>|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Create 기능 완료<br>|
+|할 일|- 채널 완료되지 않은 부분 완료(DM)<br>|
 
 ### 이한주
 |Question|Answer|
