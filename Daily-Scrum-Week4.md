@@ -51,9 +51,8 @@
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- creat workspace page 완성<br> - workspace type 정리 <br> - NCP를 이용한 파일 업로드<br>|
+|할 일|- current workspace store만들기<br> - workspace 별로 socket연결<br> - active user<br>|
 
 ## DAY4
 ### 김서영
