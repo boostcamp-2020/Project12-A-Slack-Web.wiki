@@ -58,16 +58,14 @@
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Member leave/remove 기능 구현 & 소켓연결<br>|
+|할 일|- ActionBar 모달 fix<br> - Reaction 수정<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Message socket 연결 설계<br> - Message CUD 구현|
+|할 일|- 웹 노티 OR 파일 구현<br>|
 
 ### 박준호
 |Question|Answer|
@@ -79,9 +77,9 @@
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- Logout<br> - Auth hoc 수정<br>- 채널 이동 스레드 변경안되는 문제 해결<br>- workspace 변경 시 socket 다시 연결|
+|할 일|- Active User|
+
 
 ## DAY5
 ### 김서영
