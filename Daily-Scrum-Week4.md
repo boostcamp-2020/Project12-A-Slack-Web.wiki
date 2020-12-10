@@ -70,9 +70,8 @@
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- DM Page<br>|
+|할 일|- DM create<br>|
 
 ### 이한주
 |Question|Answer|
