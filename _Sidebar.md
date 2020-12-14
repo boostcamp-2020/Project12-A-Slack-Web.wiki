@@ -45,6 +45,6 @@
 <details>
   <summary>멘토링</summary>
   <ul>
-    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/1214-mentoring>1214</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/20201214-mentoring'>20201214</a></li>
   </ul>
 </details>
