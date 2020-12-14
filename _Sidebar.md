@@ -39,7 +39,12 @@
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week3-2'>Week 3-2</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week4-1'>Week 4-1</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Weekly-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week4-2'>Week 4-2</a></li>
+  </ul>
+</details>
 
-
+<details>
+  <summary>멘토링</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/1214-mentoring>1214</a></li>
   </ul>
 </details>
