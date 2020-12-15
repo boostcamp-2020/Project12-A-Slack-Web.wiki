@@ -23,9 +23,8 @@
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- SideBar Fix<br>|
+|할 일|- All DMs Page Fix<br>|
 
 ### 이한주
 |Question|Answer|
@@ -52,9 +51,8 @@
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- All Dms Page Fix<br>|
+|할 일|- Create API Fix<br>|
 
 ### 이한주
 |Question|Answer|
