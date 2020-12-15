@@ -2,7 +2,6 @@
 - **[DAY2](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week4#day2)**
 - **[DAY3](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week4#day3)**
 - **[DAY4](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week4#day4)**
-- **[DAY5](https://github.com/boostcamp-2020/Project12-A-Slack-Web/wiki/Daily-Scrum-Week4#day5)**
 
 ## DAY2
 ### 김서영
@@ -79,32 +78,3 @@
 |한 일|- Logout<br> - Auth hoc 수정<br>- 채널 이동 스레드 변경안되는 문제 해결<br>- workspace 변경 시 socket 다시 연결|
 |할 일|- Active User|
 
-
-## DAY5
-### 김서영
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 김혜지
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 박준호
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
-
-### 이한주
-|Question|Answer|
-|:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
