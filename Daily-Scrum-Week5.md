@@ -29,8 +29,8 @@
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
+|한 일|- Workspace list page에서 하단의 'I'm slack team의 slack 참가하기' 수정<br> - workspace/new - 워크스페이스 생성시 중복 이름 X되는거 인풋 하단에 바로 표시 <br> - js 파일 재배포시 캐싱<br>- 카톡으로 보냈을 시에 미리보기 이미지<br>|
+|할 일|- typing....기능구현<br>|
 
 ## DAY3
 
@@ -64,8 +64,8 @@
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
+|한 일|- https 연결<br> - 기타 todo list<br>|
+|할 일|- active user list<br> - ...typing 기능 구현<br>|
 
 ## DAY4
 ### 김서영
