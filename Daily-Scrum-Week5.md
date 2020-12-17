@@ -67,6 +67,7 @@
 |한 일|- https 연결<br> - 기타 todo list<br>|
 |할 일|- active user list<br> - ...typing 기능 구현<br>|
 
+## DAY4
 ### 김서영
 |Question|Answer|
 |:------:|------|
