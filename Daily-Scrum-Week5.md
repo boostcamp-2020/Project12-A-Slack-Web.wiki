@@ -67,32 +67,27 @@
 |한 일|- https 연결<br> - 기타 todo list<br>|
 |할 일|- active user list<br> - ...typing 기능 구현<br>|
 
-## DAY4
 ### 김서영
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- PPT 완성|
+|할 일|- Infinite Scroll 리팩토링<br> - 리스트 중 해결해야 할 것들 쳐내기<br>|
 
 ### 김혜지
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- PPT 완성|
+|할 일|- Private route 구현|
 
 ### 박준호
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- PPT 완성<br>|
+|할 일|- TodoList 해결, Create Modal 수정<br>|
 
 ### 이한주
 |Question|Answer|
 |:------:|------|
-|한 일|- <br> - <br>|
-|할 일|- <br> - <br>|
-|하고 싶은 말|- <br> - <br>|
+|한 일|- PPT 완성<br>|
+|할 일|- workspace page 관련 TODO<br>|
 
